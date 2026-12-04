@@ -1,0 +1,128 @@
+/* 原生折叠、提前加载；按钮沿用所在书籍或栏目的主色。 */
+.writing-support {
+  margin: 28px 0;
+  padding: 24px 0 8px;
+  border-top: 1px solid var(--line, #e7e0d4);
+  color: var(--ink, #2b2723);
+  text-align: center;
+  font-family: var(--sans, sans-serif);
+}
+.writing-support-trigger {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  list-style: none;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+.writing-support-trigger::-webkit-details-marker { display: none; }
+.writing-support-trigger::marker { content: ""; }
+.writing-support .writing-support-copy {
+  margin: 0;
+  min-width: 0;
+  font-size: 15px;
+  line-height: 1.8;
+  color: var(--muted, #6e665c);
+}
+.writing-support-toggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 auto;
+  min-width: 101px;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+  background: var(--c, #385a78);
+  color: var(--on-c, #fff);
+  border-color: var(--c, #385a78);
+}
+.writing-support-trigger:hover .writing-support-toggle { filter: brightness(1.08); }
+.writing-support-open-label,
+.writing-support-details[open] .writing-support-closed-label { display: none; }
+.writing-support-details[open] .writing-support-open-label { display: inline; }
+.writing-support-trigger:focus-visible { outline: none; }
+.writing-support-trigger:focus-visible .writing-support-toggle,
+.writing-support-open:focus-visible,
+.writing-support-save:focus-visible { outline: 2px solid currentColor; outline-offset: 5px; }
+.writing-support-panel {
+  position: relative;
+  width: min(100%, 324px);
+  box-sizing: border-box;
+  margin: 18px auto 0;
+  padding: 23px 20px 18px;
+  overflow: hidden;
+  border: 1px solid var(--line, #e7e0d4);
+  border-radius: 14px;
+  background: var(--paper, #fffdf8);
+}
+.writing-support-panel::before {
+  content: "";
+  position: absolute;
+  inset: 0 0 auto;
+  height: 3px;
+  background: linear-gradient(90deg, #f0525a, #ebc56b, #7dbcb5);
+  pointer-events: none;
+}
+.writing-support .writing-support-label {
+  margin: 0 0 15px;
+  color: var(--ink, #2b2723);
+  font-size: 14px;
+  line-height: 1.5;
+}
+.writing-support-qr {
+  max-width: 264px;
+  margin: 0 auto;
+  padding: 10px;
+  box-sizing: border-box;
+  border: 1px solid #ded8ce;
+  border-radius: 8px;
+  background: #eae6df;
+}
+.writing-support-qr img {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin: 0;
+  max-width: 100%;
+  /* 保留PNG白底与安静区，允许浏览器原生长按菜单。 */
+  filter: none;
+  -webkit-touch-callout: default;
+  -webkit-user-select: auto;
+  user-select: auto;
+  touch-action: auto;
+  pointer-events: auto;
+}
+.writing-support .writing-support-hint {
+  margin: 14px 0 3px;
+  color: var(--muted, #6e665c);
+  font-size: 12px;
+  line-height: 1.7;
+}
+.writing-support-actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 4px 20px; }
+.writing-support-open,
+.writing-support-save {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  color: var(--c-ink, var(--ink, #2b2723));
+  font-size: 13px;
+  text-underline-offset: 4px;
+}
+.writing-support .writing-support-thanks {
+  margin: 6px 0 0;
+  color: var(--muted, #6e665c);
+  font-size: 12px;
+  line-height: 1.7;
+}
+@media (max-width: 600px) {
+  .writing-support { margin: 24px 0; padding-top: 22px; }
+  .writing-support .writing-support-copy { font-size: 14px; }
+  .writing-support-panel { padding-right: 16px; padding-left: 16px; }
+}
+@media print { .writing-support { display: none; } }
+@media (max-width: 360px) {
+  .writing-support-trigger { gap: 8px; }
+  .writing-support .writing-support-copy { font-size: 12px; }
+  .writing-support-toggle { min-width: 86px; padding-right: 12px; padding-left: 12px; }
+}
