@@ -1,0 +1,544 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#F7F2E9">
+  <script>
+    /* 先套用读者在阅读设置里选过的背景、字体和字号，免得页面先闪一下默认样式 */
+    (function (r) {
+      r.classList.add('js');
+      try {
+        var t = localStorage.getItem('reader-theme'), f = localStorage.getItem('reader-font'), s = localStorage.getItem('reader-size');
+        if (t) r.dataset.theme = t;
+        if (f) r.dataset.font = f;
+        if (s) r.style.setProperty('--reader-scale', s);
+      } catch (e) {}
+    })(document.documentElement);
+  </script>
+  <title>发了完整的产品目录，但客户没给下文 · 随笔</title>
+  <meta name="description" content="制造企业把几十页产品目录发给客户后，对话为何常常停在半空？本文拆解工业品采购背后的四道判断门槛、采购员与工程师的内部传递断层，以及如何降低企业专业知识的调用成本。">
+  <meta name="author" content="zhao zhao">
+  <link rel="canonical" href="https://zhaozhaolab.com/notes/2026-12-01-industrial-catalog-sales-gap/">
+  <link rel="alternate" type="application/atom+xml" title="zhao zhao · 更新" href="/feed.xml">
+  <meta property="og:site_name" content="zhao zhao">
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://zhaozhaolab.com/notes/2026-12-01-industrial-catalog-sales-gap/">
+  <meta property="og:title" content="销售不在场时，谁在替你的工厂回答来访者的疑惑？">
+  <meta property="og:description" content="发了完整产品目录却石沉大海，交易究竟卡在了哪一步？拆解工业品交易中的判断成本与内部传递断层。">
+  <meta property="og:image" content="https://zhaozhaolab.com/assets/share-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/png" sizes="192x192" href="/assets/icon-192.png">
+  <link rel="icon" type="image/svg+xml" href="/assets/icon.svg">
+  <link rel="apple-touch-icon" href="/assets/icon-180.png">
+  <meta property="article:published_time" content="2026-12-01T00:00:00+08:00">
+  <meta property="article:author" content="zhao zhao">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "发了完整的产品目录，但客户没给下文 · 随笔",
+  "alternativeHeadline": "当销售不在场时，公开资料如何回答来访者的疑惑",
+  "description": "制造企业把几十页产品目录发给客户后，对话为何常常停在半空？本文拆解工业品采购背后的四道判断门槛、采购员与工程师的内部传递断层，以及如何降低企业专业知识的调用成本。",
+  "inLanguage": "zh-CN",
+  "url": "https://zhaozhaolab.com/notes/2026-12-01-industrial-catalog-sales-gap/",
+  "mainEntityOfPage": "https://zhaozhaolab.com/notes/2026-12-01-industrial-catalog-sales-gap/",
+  "datePublished": "2026-12-01T00:00:00+08:00",
+  "dateModified": "2026-12-01T13:09:01+08:00",
+  "author": {"@type": "Person", "name": "zhao zhao", "url": "https://zhaozhaolab.com/"},
+  "copyrightHolder": {"@type": "Person", "name": "zhao zhao", "url": "https://zhaozhaolab.com/"},
+  "copyrightYear": 2026,
+  "isPartOf": {"@type": "Blog", "name": "随笔", "url": "https://zhaozhaolab.com/notes/", "author": {"@type": "Person", "name": "zhao zhao", "url": "https://zhaozhaolab.com/"}}
+}
+</script>
+
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","url":"https://zhaozhaolab.com/notes/2026-12-01-industrial-catalog-sales-gap/","mainEntity":[{"@type":"Question","name":"制造企业把选型逻辑和适用边界写进公开网页，会不会泄露技术机密？","acceptedAnswer":{"@type":"Answer","text":"不会。公开选型边界不涉及核心冶炼配方、专有图纸或客户保密项目资料，而是向来访者清晰说明“不同工况怎么选、询价前需准备哪些参数、工厂的定制与交付边界在哪里”。主动划清边界反而能建立专业工程买家的技术信任。"}},{"@type":"Question","name":"中小型制造企业没有预算推翻重做官网，该如何低成本启动？","acceptedAnswer":{"@type":"Answer","text":"只需从过去半年的邮件与聊天记录中挑选 1 到 3 个客户最常询问、销售解释成本最高且工厂交付能力过硬的高频问题，各自制作一份包含“工况适用边界 + 工艺实证 + 参数自查表”的独立单页，放入日常销售跟进中验证即可。"}}]}</script>
+  <link rel="stylesheet" href="/assets/themes/editorial.css?v=202612121609">
+  <link rel="stylesheet" href="/assets/library.css?v=202612121609">
+  <link rel="stylesheet" href="/assets/share.css?v=202612121609">
+  <link rel="stylesheet" href="/assets/writing-support.css?v=202612121609">
+  <link rel="stylesheet" href="/assets/reader.css?v=202612121609">
+</head>
+<body class="layout-chapter article-headings-left">
+  <header class="topbar">
+    <a class="brand" href="/"><img class="brand-mark" src="/assets/icon.svg" alt="" width="28" height="28">zhao zhao</a>
+    <nav class="topnav" aria-label="网站导航">
+      <a href="/">首页</a>
+      <a href="/fish/">不存在的鱼</a>
+      <a href="/notes/" aria-current="page">随笔</a>
+      <a href="/about/">关于</a>
+    </nav>
+  </header>
+
+  
+<main class="reader-page" id="reader-top" style="--c: #825A41; --on-c: #FAF7F1">
+  <div class="reader-progress" aria-hidden="true"><span></span></div>
+  <div class="reader-running" aria-hidden="true"><span class="running-book">随笔 · </span><span class="running-name">发了完整的产品目录，但客户没给下文</span></div>
+  <div class="reader-percent" aria-hidden="true">0%</div>
+
+  <div class="reader-shell">
+    <article class="reader-card" data-book="notes" data-column>
+<nav class="breadcrumb" aria-label="当前位置">
+  <ol>
+    <li><a href="/">首页</a></li>
+    <li><a href="/notes/">随笔</a></li>
+    <li><span aria-current="page">发了完整的产品目录，但客户没给下文</span></li>
+  </ol>
+</nav>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {"@type": "ListItem", "position": 1, "name": "首页", "item": "https://zhaozhaolab.com/"},
+    {"@type": "ListItem", "position": 2, "name": "随笔", "item": "https://zhaozhaolab.com/notes/"},
+    {"@type": "ListItem", "position": 3, "name": "发了完整的产品目录，但客户没给下文", "item": "https://zhaozhaolab.com/notes/2026-12-01-industrial-catalog-sales-gap/"}
+  ]
+}
+</script>
+
+      <header class="chapter-head">
+        <h1><span class="chapter-label">工业商业观察</span>发了完整的产品目录，但客户没给下文</h1>
+        <p class="meta">
+          <time datetime="2026-12-01T00:00:00+08:00">2026年12月1日</time><span class="chapter-meta-extra">约 4200 字，读完约 11 分钟</span>
+        </p>
+      </header>
+
+      <div class="prose">
+        <blockquote>
+  <p>工业商业观察 001｜当销售不在场时，公开资料如何为来访者解惑</p>
+</blockquote>
+
+<p>在工业品与工程装备的销售里，很多制造型企业都遇到同一种僵局。</p>
+
+<p>一本产品目录印得相当气派：首页是整洁的现代化车间，接着按产线排满产品大类，每款型号下面列着尺寸、重量和材质参数，末页附着联系方式。客户找上门时，业务员第一时间把这本几十页的目录发过去，满怀期待地等对方挑型号、问价格。</p>
+
+<p>可接下来的对话，往往就那样悬在了半空。客户既没有明确拒绝，也不再往下推进，业务员隔几天跟进一次，得到的回复大多是“还在看”“再内部评估一下”。</p>
+
+<p>起初，我在帮一些制造企业梳理产品资料时，也以为这只是常见的“客户在比价”或“市场需求放缓”。直到我把工厂的参数表，和买家的实际采购动作一张张对照着排开，才看清一个更普遍的真相：<strong>很多需求之所以停在原地，并不是客户不想买，而是他在没有销售人员手把手解释的情况下，根本没法自己跨出做决定的第一步。</strong></p>
+
+<h2 id="一-交易卡住往往不是因为价格而是因为怕选错">一、 交易卡住，往往不是因为价格，而是因为“怕选错”</h2>
+
+<p>买一件日常消费品，看清款式和价格就能下单——哪怕买错了，损失也不过几十上百块钱。但工业品和工程工具的采购不是这样。</p>
+
+<p>以矿山或基建工地上常用的旋挖钻斗和取芯筒为例。它们就像是装在大型钻机前端的各类“重型刀头”：有的负责挖土，有的负责啃碎硬岩，有的负责清理孔底。采购方表面上在买一件钢铁制品，实际上在为整座工地的施工进度承担风险——这件工具装在现有设备上能不能严丝合缝地运转，面对特定岩层会不会半天就磨平，一旦中途卡钻或断齿导致整台大型设备停工，每天的损失谁来背责？</p>
+
+<p>同一类工具，换一种地层硬度、设备动力或连接接口，所需的结构配置就可能完全不同。就像给机器配刀头，连接形状和尺寸得一毫米不差地对上；即便装得上去，也得扛住实际作业中的巨大扭矩。</p>
+
+<p>偏偏在绝大多数公司里，<strong>负责找供应商的人，往往不是拍板用不用的人。</strong></p>
+
+<p>日常在微信或邮件里和销售人员对接的，通常是采购专员。他们既没有权限独立确定技术规格，也很难仅凭几张规格表去赌一家陌生工厂的交付能力。从“知道自己要买工具”到“愿意坐下来谈报价和交期”，来访者心里横着四道必须先解开的疑惑：</p>
+
+<ul>
+  <li><strong>工况适配</strong>：这款结构到底适不适合我手头的设备和施工条件？</li>
+  <li><strong>制造实绩</strong>：这家供应商是真的懂工艺、能稳定量产，还是只做简单拼装？</li>
+  <li><strong>综合成本</strong>：单价之外，使用寿命、易损件更换频率和运输周期算下来是否划算？</li>
+  <li><strong>内部核对</strong>：这些信息能不能顺畅地拿给工地上的总工程师和项目经理看，让他们一起点头？</li>
+</ul>
+
+<p>这四道门槛里，只要有一道缺乏足够的依据支撑，一个原本真实的需求就会停在原地。</p>
+
+<p>当然，客户的迟疑有时源于预算未批、工程延期或采购窗口未到。这些外部条件不是供应商靠改资料就能改变的。真正值得制造企业区分的是：<strong>哪些停滞是因为客户时机未到，哪些停滞是因为供应商没把解疑和判断所需的依据交到客户手上。</strong></p>
+
+<p>后者，才是企业自己能握住的主动权。</p>
+
+<h2 id="二-工厂按车间产线排目录客户按眼下麻烦找答案">二、 工厂按“车间产线”排目录，客户按“眼下麻烦”找答案</h2>
+
+<p>我翻看不少制造企业的网站和宣传册时，常看到一种整齐却低效的排列方式：先讲企业荣誉与厂房规模，再按车间产线列出产品大类，每款产品下面配一张密密麻麻的参数表。</p>
+
+<p>这在生产管理上很合理——相近的材料和加工工艺放在一起，便于管理图纸和安排排产。可一个带着具体麻烦进场的来访者，脑子里的检索路径完全相反。在真实业务中，客户往往是从四个不同的入口找上门的：</p>
+
+<div class="table-wrap">
+
+  <table>
+    <thead>
+      <tr>
+        <th>客户找上门的真实入口</th>
+        <th>买家当下的处境</th>
+        <th>他在开口询价前最想确认的事</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>1. 带着施工麻烦找解法</strong></td>
+        <td>遇到硬岩钻进太慢、钻齿磨损过快或黏土卸土难，工期被拖住</td>
+        <td>哪种结构设计能改善当前工况，不适用的边界在哪里</td>
+      </tr>
+      <tr>
+        <td><strong>2. 报出在役设备找替换</strong></td>
+        <td>工地上已有在役钻机，旧钻具磨损或损坏，需要第三方替换</td>
+        <td>连接接口尺寸能否严丝合缝匹配，能否扛住现有设备的扭矩</td>
+      </tr>
+      <tr>
+        <td><strong>3. 拿着非标图纸问定制</strong></td>
+        <td>遇到特殊桩径或复杂工法，标准目录里的规格全都不适用</td>
+        <td>工厂有没有真实的非标设计与重型加工能力，打样前要提供哪些参数</td>
+      </tr>
+      <tr>
+        <td><strong>4. 租赁与渠道商谈补货</strong></td>
+        <td>手头管理多台设备或分销网络，需要常年消耗品与易损件</td>
+        <td>钻齿、耐磨件的批次质量是否稳定，常用规格的库存与补货周期多长</td>
+      </tr>
+    </tbody>
+  </table>
+
+</div>
+
+<p>这些需求最终可能落到工厂的同一条产线上，但它们的触发原因、决策顾虑和沟通入口截然不同。</p>
+
+<p>如果产品资料只是一本按产线排列的通用目录，或者关键解释都散落在销售人员的零散语音和聊天记录里，采购专员在公司内部转述时就会非常吃力；而几十页的厚重画册，现场工程师在工地上根本没时间从头翻找。一份结构清晰、能独立阅读的专项说明，恰好能帮采购员完成一次“跨部门的内部核对”——他只要把链接或单页转给工程师，工程师在几分钟内就能对照现场条件，指出还缺哪些参数。</p>
+
+<h2 id="三-两种写法两种完全不同的沟通结果">三、 两种写法，两种完全不同的沟通结果</h2>
+
+<p>要让公开资料在销售不在场时独立回答来访者的疑惑，关键不在于把宣传语写得更华丽，而在于把冷冰冰的参数放回客户的实际作业条件里。</p>
+
+<p>以工程钻具里最常见的一个痛点——<strong>“高磨蚀性硬岩钻进慢、钻齿损耗快”</strong>为例，我试着把两种不同的资料准备方式摆在一起做了对照：</p>
+
+<div class="table-wrap">
+
+  <table>
+    <thead>
+      <tr>
+        <th>对比维度</th>
+        <th>传统的产品目录写法</th>
+        <th>围绕来访者疑惑的专项写法</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>核心内容</strong></td>
+        <td>列出“岩石取芯筒 / 重载钻斗”型号表，写明直径、筒高、钢板厚度</td>
+        <td>围绕单一硬岩工况讲透适用边界、参数核对与工艺实证</td>
+      </tr>
+      <tr>
+        <td><strong>表达方式</strong></td>
+        <td>配上一句“采用优质合金钢，耐磨耐用，欢迎询价”</td>
+        <td>主动写明哪些超硬完整岩层或强裂隙地层不建议套用标准款，用焊接坡口工艺、耐磨层处理与出厂质检标准替代空洞口号</td>
+      </tr>
+      <tr>
+        <td><strong>买家动作</strong></td>
+        <td>翻完依然不知道哪款能扛住工地岩层，对话很快冷却</td>
+        <td>采购员直接把页面转给工程师，按“地层岩样硬度、钻机扭矩、目标孔径孔深、钻杆接口尺寸”四项自查表核对后进入报价</td>
+      </tr>
+    </tbody>
+  </table>
+
+</div>
+
+<p>具体来说，一份真正能帮来访者解开疑惑、完成判断的专项页面，需要围绕这一种工况把三件事讲透：</p>
+
+<ol>
+  <li><strong>主动划清适用边界</strong>：直接说明截齿式或滚刀式结构各自适合什么强度的岩层，同时坦诚标注<strong>哪些超硬完整岩层或强裂隙地层不建议直接套用标准款</strong>。把“不能用”的地方写出来，非但不会吓跑客户，反而能让懂行的工程师一眼认出这是真正做过现场的实力工厂；</li>
+  <li><strong>给出一张“询价前参数自查表”</strong>：明确告诉客户，在进入报价前请先核对四项现场数据——<strong>地层岩样与大致硬度、所用钻机型号与最大扭矩、目标孔径与孔深、现有钻杆连接接口尺寸</strong>；</li>
+  <li><strong>把口号还原为制造实证</strong>：用关键受力部位的焊接坡口工艺、耐磨层处理细节和出厂质检标准，替代空泛的“质量可靠”。</li>
+</ol>
+
+<p>这里有一条必须守住的工程分寸：<strong>公开的选型说明负责帮来访者完成初步判断，但不能替代具体的工程确认。</strong> 遇到复杂地质、特殊设备负荷或非标结构时，依然需要双方技术人员结合现场数据共同核定。同时，企业也无需为了展示实力而泄露核心冶炼配方、专有图纸或客户保密项目——买家在下单前真正想弄明白的，从来不是工厂的内部制造诀窍，而是“我的工地该怎么选、选型前要准备哪些数据、你们的交付边界在哪里”。</p>
+
+<h2 id="四-专业知识的调用成本">四、 专业知识的“调用成本”</h2>
+
+<p>接触的制造企业越多，我越发觉得，工厂车间里的实战知识其实并不少，只是分散在不同岗位上：研发人员熟悉选型条件，车间主管了解制造公差与工艺上限，老销售员则攒了一肚子关于接口匹配和历史客诉的经验。</p>
+
+<p>每当客户提出一个问题，销售人员就要去查图纸、问技术、跑车间，再把答案整理成客户能听懂的话。对于特殊非标需求，这个过程很有必要；但如果不同客户反复提出相近的基础问题，企业每次都从头组织一遍答案，就会产生一项极容易被忽略的经营损耗——<strong>专业知识的调用成本</strong>。</p>
+
+<p><strong>企业拥有知识，并不等于已经具备了低成本把知识交到客户手上的能力。</strong></p>
+
+<p>把那些反复被问到的基础选型逻辑、接口核对方法和交付实证，整理成经过技术审核的网页或专题资料，前期确实需要投入时间，也需要随工艺变化持续更新。但一旦建成，同一份内容既能在搜索引擎里接住主动找解法的陌生访客，也能成为销售人员日常开发时的破冰工具，还能在客户公司内部反复流转。销售人员因此能从重复的“人工传话”中腾出手，把精力留给真正需要临场谈判和复杂协调的订单。</p>
+
+<p>更重要的是，来访者在公开资料里解开了初步疑惑之后，并非只有“马上下单”这一种好结果：</p>
+
+<ul>
+  <li><strong>条件匹配的真实项目</strong>，因为提前对齐了关键参数，跳过漫长的试探期，更快进入技术确认和实质报价；</li>
+  <li><strong>项目尚未落地的潜在买家</strong>，可以先留在资料池里自主了解，不必过早占用销售和工程师的工时；</li>
+  <li><strong>根本不在企业供应范围内的需求</strong>，双方也能在第一时间看清不匹配之处，体面地各自省下时间。</li>
+</ul>
+
+<p>对于人手有限的团队而言，尽早把“不适合做的单子”礼貌地筛出去，和尽早把“能做成的好单子”推进报价一样值钱。</p>
+
+<h2 id="五-不用推翻重做官网先从一个高频问题开始">五、 不用推翻重做官网，先从一个高频问题开始</h2>
+
+<p>每次聊到资料重构，不少企业负责人都会担心是不是要把整套网站推翻重做。其实完全不必。更稳妥、也更省成本的起步方式，是做一次小范围的尝试：</p>
+
+<ol>
+  <li><strong>从日常沟通里挑出 1 到 3 个高频问题</strong>：让一线业务员翻出最近几个月的邮件和聊天记录，找出那些被客户问得最多、解释起来最费劲，同时工厂自身交付能力也最过硬的典型需求；</li>
+  <li><strong>围绕单个问题建一份完整说明</strong>：针对这几个痛点，各自整理一份经过技术人员审核的独立页面或资料单——从常见工况麻烦讲起，给出选型依据与适用边界，附上可核对的工艺与质检实证，最后留一张清晰的参数自查表；</li>
+  <li><strong>放进真实业务跟进里观察变化</strong>：让销售人员在日常开发与回复中实际使用这些资料，观察三个实实在在的信号——客户主动回传完整参数的比例有没有提高、同类基础问题是否减少了重复解释、从首次沟通到进入实质报价的周期有没有缩短。</li>
+</ol>
+
+<p>如果这些变化没有发生，企业需要回头检查的，是切入的痛点选得准不准、资料有没有真正解开买家的疑惑，或者真正的限制其实在价格、交期与市场准入上，而不是继续盲目扩充页面数量。</p>
+
+<p>在准备扩招销售团队、增加广告投放或者改版网站之前，我认为每家制造企业都值得先问自己一个问题：</p>
+
+<p><strong>当一位有真实需求的陌生来访者拿到企业的公开资料，而销售人员暂时不在场时，他能否先解开自己最关心的选型与交付疑惑，并清楚知道下一步该把哪些参数交给你？</strong></p>
+
+<p>这个问题的答案，决定了企业车间里积累多年的专业能力，究竟有多少能够真正走上市场、参与交易。</p>
+
+<hr />
+
+<h2 id="沟通中大家会交流的问题">沟通中大家会交流的问题</h2>
+
+<p><strong>Q：制造企业把选型逻辑和适用边界写进公开网页，会不会泄露技术机密？</strong>
+A：不会。公开选型边界不涉及核心冶炼配方、专有图纸或客户保密项目资料，而是向来访者清晰说明“不同工况怎么选、询价前需准备哪些参数、工厂的定制与交付边界在哪里”。主动划清边界反而能建立专业工程买家的技术信任。</p>
+
+<p><strong>Q：中小型制造企业没有预算推翻重做官网，该如何低成本启动？</strong>
+A：只需从过去半年的邮件与聊天记录中挑选 1 到 3 个客户最常询问、销售解释成本最高且工厂交付能力过硬的高频问题，各自制作一份包含“工况适用边界 + 工艺实证 + 参数自查表”的独立单页，放入日常销售跟进中验证即可。</p>
+
+      </div>
+      <aside class="article-rights" aria-label="版权与引用">
+        <p>本文版权归作者 zhao zhao 所有。欢迎转载，请注明作者和出处，并附原文链接。</p>
+        <p>引用本文：zhao zhao，《发了完整的产品目录，但客户没给下文》（随笔），2026年12月1日，<span class="cite-url">https://zhaozhaolab.com/notes/2026-12-01-industrial-catalog-sales-gap/</span></p>
+      </aside>
+      <div class="share-end" data-share-js>
+        <p>读完了，转给可能需要的朋友</p>
+        <div class="actions">
+          <button type="button" class="btn" data-share-open>分享这篇</button>
+          <button type="button" class="btn ghost" data-share-copy>复制链接</button>
+        </div>
+        <p class="share-end-tip">也可以选中喜欢的句子（手机上长按），写下想法，生成卡片发出去</p>
+        <p class="share-end-tip">读完有想法、有疑问，欢迎<a href="#" class="notes-link" data-mail-author data-mail-subject="读《发了完整的产品目录，但客户没给下文》">给作者写信</a></p>
+      </div><section class="writing-support" aria-label="自愿支持写作">
+  <details class="writing-support-details">
+    <summary class="writing-support-trigger" aria-label="支持写作">
+      <span class="writing-support-copy">若有启发，欢迎支持我的写作。</span>
+      <span class="btn writing-support-toggle" aria-hidden="true"><span class="writing-support-closed-label">支持写作</span><span class="writing-support-open-label">收起</span></span>
+    </summary>
+  <div class="writing-support-panel">
+      <p class="writing-support-label">微信赞赏 · 自愿支持</p>
+      <div class="writing-support-qr">
+        <img src="/assets/img/support-card.png" alt="微信赞赏码" width="432" height="432" loading="eager" fetchpriority="low" decoding="async">
+      </div>
+      <p class="writing-support-hint">长按二维码进行识别</p>
+      <div class="writing-support-actions">
+        <a class="writing-support-open" href="/assets/img/support-card.png" target="_blank" rel="noopener">查看大图</a>
+        <a class="writing-support-save" href="/assets/img/support-card.png" download="wechat-appreciation.png">保存赞赏码</a>
+      </div>
+      <p class="writing-support-thanks">谢谢你的阅读。</p>
+  </div>
+  </details>
+</section>
+
+      <nav class="chapter-end" aria-label="章节导航">
+        <a class="next-chapter" href="/notes/2026-12-04-road-through-difficulty/" rel="next"><small>下一篇</small><span>路是在破窘里走顺的</span></a>
+        <div class="chapter-end-links">
+          <a href="/notes/2026-11-21-after-knowing-where-the-sun-is/" rel="prev">← 上一篇：知道阳光在哪里以后</a>
+          <span class="chapter-end-home">
+            <a href="/notes/">全部文章</a>
+            <a href="/">回到首页</a>
+          </span>
+        </div>
+      </nav>
+    </article>
+  </div>
+
+  <div class="reader-tools" role="toolbar" aria-label="阅读工具">
+    <a class="tool" href="/">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10.5L12 4l8 6.5"/><path d="M6.5 9v10h11V9"/><path d="M10 19v-5h4v5"/></svg>
+      <span class="tool-label">首页</span>
+    </a>
+    <a class="tool" href="/notes/" data-open="reader-toc" aria-controls="reader-toc" aria-expanded="false">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M8 6h12M8 12h12M8 18h12M4 6h.01M4 12h.01M4 18h.01"/></svg>
+      <span class="tool-label">目录</span>
+    </a>
+    <button class="tool" type="button" data-needs-js data-open="reader-settings" aria-controls="reader-settings" aria-expanded="false">
+      <span aria-hidden="true">Aa</span>
+      <span class="tool-label">阅读设置</span>
+    </button>
+    <button class="tool" type="button" data-needs-js data-share-open>
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="2.5"/><circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="19" r="2.5"/><path d="M8.2 10.8l7.6-4.4M8.2 13.2l7.6 4.4"/></svg>
+      <span class="tool-label">分享</span>
+    </button>
+    <a class="tool" href="#reader-top" data-top>
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+      <span class="tool-label">回到顶部</span>
+    </a>
+  </div>
+
+  <div class="reader-panel" id="reader-settings" role="dialog" aria-label="阅读设置" hidden>
+    <div class="panel-row">
+      <span class="panel-label">字号</span>
+      <div class="stepper">
+        <button type="button" data-scale="-1" aria-label="缩小字号">A−</button>
+        <output data-scale-value>100%</output>
+        <button type="button" data-scale="1" aria-label="放大字号">A+</button>
+      </div>
+    </div>
+    <div class="panel-row">
+      <span class="panel-label">字体</span>
+      <div class="seg">
+        <button type="button" data-font-set="serif" aria-pressed="true">宋体</button>
+        <button type="button" data-font-set="sans" aria-pressed="false">黑体</button>
+      </div>
+    </div>
+    <div class="panel-row">
+      <span class="panel-label">背景</span>
+      <div class="swatches">
+        <button type="button" class="sw-auto" data-theme-set="" aria-pressed="true"><i></i>自动</button>
+        <button type="button" class="sw-light" data-theme-set="light" aria-pressed="false"><i></i>白天</button>
+        <button type="button" class="sw-sepia" data-theme-set="sepia" aria-pressed="false"><i></i>护眼</button>
+        <button type="button" class="sw-dark" data-theme-set="dark" aria-pressed="false"><i></i>夜间</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="reader-overlay" data-close hidden></div>
+  <aside class="reader-drawer" id="reader-toc" role="dialog" aria-modal="true" aria-labelledby="reader-toc-title" hidden>
+    <header class="drawer-head">
+      <div>
+        <small>随笔</small>
+        <h2 id="reader-toc-title" class="sr-only">全部文章和笔记</h2>
+        <div class="drawer-tabs" role="tablist">
+          <button type="button" role="tab" aria-selected="true" data-drawer-tab="toc">全部文章</button>
+          <button type="button" role="tab" aria-selected="false" data-drawer-tab="notes">我的笔记<small data-notes-count></small></button>
+        </div>
+      </div>
+      <button class="drawer-close" type="button" data-close aria-label="关闭目录">×</button>
+    </header>
+    <ol class="drawer-list" data-drawer-pane="toc">
+      <li><a href="/notes/2026-10-22-still-not-turning-back/">
+        <span>还不肯调头</span></a></li>
+      <li><a href="/notes/2026-10-22-crutch-and-system/">
+        <span>拐杖与系统的边界</span></a></li>
+      <li><a href="/notes/2026-10-22-after-dawn/">
+        <span>天亮以后</span></a></li>
+      <li><a href="/notes/2026-10-24-ability-obsession-wasteland/">
+        <span>能力、执念与废土</span></a></li>
+      <li><a href="/notes/2026-11-21-after-knowing-where-the-sun-is/">
+        <span>知道阳光在哪里以后</span></a></li>
+      <li><a href="/notes/2026-12-01-industrial-catalog-sales-gap/" aria-current="page">
+        <span>发了完整的产品目录，但客户没给下文</span></a></li>
+      <li><a href="/notes/2026-12-04-road-through-difficulty/">
+        <span>路是在破窘里走顺的</span></a></li>
+      <li><a href="/notes/2026-12-08-life-does-not-have-to-wait/">
+        <span>生活不必等到以后</span></a></li>
+      <li><a href="/notes/2026-12-10-looking-back-beyond-the-circle/">
+        <span>跳出原来的圈层再回眸</span></a></li>
+      <li><a href="/notes/2026-12-24-crossing-our-own-rivers/">
+        <span>同舟，但也都在自渡</span></a></li>
+    </ol>
+    <div class="drawer-notes" data-drawer-pane="notes" data-notes-list hidden></div>
+  </aside>
+</main>
+<div class="share-overlay" data-share-close hidden></div>
+<div class="share-panel" id="share-panel" role="dialog" aria-modal="true" aria-labelledby="share-heading" hidden
+  data-share-title="发了完整的产品目录，但客户没给下文"
+  data-share-url="https://zhaozhaolab.com/notes/2026-12-01-industrial-catalog-sales-gap/"
+  data-share-desc="目录越做越厚，客户的沉默却越来越长。工厂习惯按车间产线排型号，买家却只按眼下的工况找答案。一份只罗列规格的手册发出去，究竟是在帮客户做决定，还是把选型的难题全甩给了对方？"
+  data-share-from="随笔 · zhao zhao"
+  data-share-author="zhao zhao"
+  data-share-color="#825A41"
+  data-qr-src="/assets/qrcode.js?v=202612121609">
+  <header class="share-head">
+    <h2 id="share-heading">分享给朋友</h2>
+    <button class="share-close" type="button" data-share-close aria-label="关闭">×</button>
+  </header>
+  <p class="share-name">发了完整的产品目录，但客户没给下文</p>
+  <div class="share-actions">
+    <button type="button" data-share-copy>
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 14a5 5 0 0 0 7 0l3-3a5 5 0 0 0-7-7l-1 1"/><path d="M14 10a5 5 0 0 0-7 0l-3 3a5 5 0 0 0 7 7l1-1"/></svg>
+      <span>复制链接</span>
+    </button>
+    <button type="button" data-share-poster>
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8h8M8 12h8M8 16h4"/></svg>
+      <span>分享图</span>
+    </button>
+    <button type="button" data-share-native hidden>
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 15V3M7 8l5-5 5 5"/><path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7"/></svg>
+      <span>更多</span>
+    </button>
+    <a href="https://service.weibo.com/share/share.php?url=https%3A%2F%2Fzhaozhaolab.com%2Fnotes%2F2026-12-01-industrial-catalog-sales-gap%2F&amp;title=%E5%8F%91%E4%BA%86%E5%AE%8C%E6%95%B4%E7%9A%84%E4%BA%A7%E5%93%81%E7%9B%AE%E5%BD%95%EF%BC%8C%E4%BD%86%E5%AE%A2%E6%88%B7%E6%B2%A1%E7%BB%99%E4%B8%8B%E6%96%87" target="_blank" rel="noopener">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1.1-4.6A8 8 0 1 1 21 12z"/></svg>
+      <span>微博</span>
+    </a>
+  </div>
+  <div class="share-wechat" data-share-wechat>
+    <div class="share-qr" data-share-qr aria-hidden="true"></div>
+    <p class="share-tip" data-share-tip>微信扫一扫，在手机上打开，<br>再点右上角 ··· 发给朋友或分享到朋友圈</p>
+  </div>
+  <div class="share-poster" data-share-poster-out hidden>
+    <img alt="这篇文章的分享图" data-share-poster-img>
+    <p class="share-tip">手机上长按图片保存；电脑上 <a href="#" download data-share-poster-save>下载图片</a></p>
+  </div>
+  <p class="share-status" role="status" aria-live="polite" data-share-status></p>
+</div>
+<script src="/assets/share.js?v=202612121609" defer></script>
+
+<div id="notes-ui" data-mail-user="hi" data-mail-host="zhaozhaolab.com" data-book="notes" data-book-title="随笔" data-kind="column" data-author="zhao zhao" data-color="#825A41" data-site="https://zhaozhaolab.com/" style="--c: #825A41">
+  <div class="share-overlay" data-notes-close hidden></div>
+  <div class="share-panel note-sheet" role="dialog" aria-modal="true" aria-labelledby="note-sheet-title" data-note-sheet hidden>
+    <header class="share-head">
+      <h2 id="note-sheet-title">写想法</h2>
+      <button class="share-close" type="button" data-notes-close aria-label="关闭">×</button>
+    </header>
+    <blockquote class="note-quote" data-sheet-quote></blockquote>
+    <label class="sr-only" for="note-text">我的想法</label>
+    <textarea id="note-text" rows="4" maxlength="1000" placeholder="读到这里，你想到了什么？"></textarea>
+    <p class="note-private">只保存在你这台设备的浏览器里，别人看不到；想让朋友看到，就生成卡片发出去。</p>
+    <div class="note-sheet-actions">
+      <button type="button" class="note-del" data-sheet-del hidden>删除这条笔记</button>
+      <button type="button" class="btn ghost" data-sheet-save>保存</button>
+      <button type="button" class="btn" data-sheet-card>保存并生成卡片</button>
+    </div>
+    <p class="note-mail-line">也可以<button type="button" class="notes-link" data-sheet-mail>保存并发给作者</button>。</p>
+  </div>
+  <div class="share-panel note-card-panel" role="dialog" aria-modal="true" aria-labelledby="note-card-title" data-note-card hidden>
+    <header class="share-head">
+      <h2 id="note-card-title">想法卡片</h2>
+      <button class="share-close" type="button" data-notes-close aria-label="关闭">×</button>
+    </header>
+    <img class="note-card-img" alt="原文和想法的分享卡片" data-card-img>
+    <p class="share-tip note-card-tip">手机上长按图片，可以保存或直接发给朋友；朋友扫卡片上的二维码，会打开原文这一段。</p>
+    <div class="note-card-actions">
+      <a class="btn" href="#" download data-card-save>保存图片</a>
+      <button type="button" class="btn ghost" data-card-copy>复制原文和链接</button>
+    </div>
+  </div>
+  <div class="share-panel note-card-panel" role="dialog" aria-modal="true" aria-labelledby="note-book-title" data-note-book hidden>
+    <header class="share-head">
+      <h2 id="note-book-title">笔记长图</h2>
+      <button class="share-close" type="button" data-notes-close aria-label="关闭">×</button>
+    </header>
+    <p class="share-tip note-card-tip">手机上长按图片，可以保存或直接发给朋友；朋友扫图上的二维码，会打开这本书。</p>
+    <div class="note-book-imgs" data-book-imgs></div>
+  </div>
+  <div class="share-panel note-sheet" role="dialog" aria-modal="true" aria-labelledby="note-mail-title" data-note-mail hidden>
+    <header class="share-head">
+      <h2 id="note-mail-title">发给作者</h2>
+      <button class="share-close" type="button" data-notes-close aria-label="关闭">×</button>
+    </header>
+    <p class="note-private">下面这段会发到作者的邮箱 <button type="button" class="notes-link" data-mail-addr title="复制邮箱地址"></button>，可以先改一改、再补几句。邮件由你自己的邮箱发出，网站不会记录任何内容。</p>
+    <label class="sr-only" for="note-mail-text">邮件内容</label>
+    <textarea id="note-mail-text" rows="7" maxlength="6000" data-mail-text></textarea>
+    <p class="note-private" data-mail-wx hidden>在微信里可能打不开邮件程序：先点“复制内容”，再到任意邮箱里粘贴，发给上面的地址；也可以点右上角“…”，在浏览器里打开本页再发。</p>
+    <div class="note-sheet-actions">
+      <button type="button" class="btn ghost" data-mail-copy>复制内容</button>
+      <a class="btn" href="#" data-mail-go>用邮件发送</a>
+    </div>
+  </div>
+  <div class="share-panel note-sheet" role="dialog" aria-modal="true" aria-labelledby="note-restore-title" data-note-restore hidden>
+    <header class="share-head">
+      <h2 id="note-restore-title">恢复笔记</h2>
+      <button class="share-close" type="button" data-notes-close aria-label="关闭">×</button>
+    </header>
+    <p class="note-private">把之前点“备份笔记”复制的那一整段文字粘贴到下面。这台设备上已有的笔记不会被覆盖，重复的会跳过。</p>
+    <label class="sr-only" for="note-restore-text">备份文字</label>
+    <textarea id="note-restore-text" rows="5" placeholder="【笔记备份】……"></textarea>
+    <p class="note-restore-msg" role="alert" data-restore-msg></p>
+    <div class="note-sheet-actions">
+      <button type="button" class="btn ghost" data-notes-close>取消</button>
+      <button type="button" class="btn" data-restore-go>恢复</button>
+    </div>
+  </div>
+</div>
+<script src="/assets/notes.js?v=202612121609" defer></script>
+
+<script src="/assets/reader.js?v=202612121609" defer></script>
+
+
+  <footer class="site-footer">
+    <div class="wrap">© 2026 zhao zhao · 每周更新</div>
+  </footer>
+</body>
+</html>
