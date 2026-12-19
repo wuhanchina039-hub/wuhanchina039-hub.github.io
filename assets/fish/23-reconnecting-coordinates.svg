@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1360" height="968" viewBox="0 0 1360 968"
+     font-family="'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', sans-serif" text-anchor="middle">
+  <rect width="1360" height="968" fill="#fcfcfc"/>
+  <rect x="48" y="40" width="1265" height="897" rx="40" fill="#f6f6f6"/>
+
+  <g fill="none" stroke="#b18a41" stroke-width="5">
+    <path d="M224 720 C501 301 831 69 1136 256"/>
+    <path d="M224 720 L680 505 L1136 256" stroke-dasharray="22 14"/>
+  </g>
+
+  <g fill="#e7ecf0">
+    <circle cx="224" cy="720" r="80"/>
+    <circle cx="680" cy="505" r="80"/>
+    <circle cx="1136" cy="256" r="80"/>
+  </g>
+  <g fill="#627187">
+    <circle cx="224" cy="720" r="24.5"/>
+    <circle cx="680" cy="505" r="24.5"/>
+    <circle cx="1136" cy="256" r="24.5"/>
+  </g>
+
+  <text x="628" y="112" font-size="40" fill="#b18a41">旧积累与新条件重新连接</text>
+  <g fill="#222">
+    <g font-size="44" font-weight="700">
+      <text x="195" y="588" font-size="42">2018—2019</text>
+      <text x="680" y="372">2022</text>
+      <text x="1136" y="124">今天</text>
+    </g>
+    <g font-size="44">
+      <text x="224" y="839">问题识别</text>
+      <text x="680" y="623">认知延展</text>
+      <text x="1136" y="374">实践积累</text>
+    </g>
+  </g>
+  <g font-size="40" fill="#5c6470">
+    <text x="224" y="897">平台构想</text>
+    <text x="680" y="681">协作关系</text>
+    <text x="1136" y="432">方法与验证</text>
+  </g>
+</svg>
