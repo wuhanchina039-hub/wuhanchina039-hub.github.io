@@ -1,0 +1,33 @@
+<svg viewBox="0 0 300 400" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <linearGradient id="bgNotes" x1="0.12" y1="0" x2="0.88" y2="1">
+          <stop offset="0%" stop-color="#df8a52"/>
+          <stop offset="52%" stop-color="#c9703c"/>
+          <stop offset="100%" stop-color="#af5b2d"/>
+        </linearGradient>
+        <radialGradient id="glowNotes" cx="0.65" cy="0.28" r="0.64">
+          <stop offset="0%" stop-color="#ffe5b4" stop-opacity=".46"/>
+          <stop offset="55%" stop-color="#f5b87e" stop-opacity=".16"/>
+          <stop offset="100%" stop-color="#af5b2d" stop-opacity="0"/>
+        </radialGradient>
+        <filter id="frost2"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="3" stitchTiles="stitch"/><feColorMatrix type="matrix" values="0 0 0 0 1 0 0 0 0 0.98 0 0 0 0 0.94 0 0 0 0.045 0"/></filter>
+      </defs>
+      <rect width="300" height="400" fill="url(#bgNotes)"/>
+      <rect width="300" height="400" fill="url(#glowNotes)"/>
+      <rect width="300" height="400" filter="url(#frost2)"/>
+      <rect x="0" y="0" width="14" height="400" fill="#7c3a18" opacity=".22"/>
+      <rect x="18" y="18" width="264" height="364" fill="none" stroke="#fff9ee" stroke-opacity=".40" stroke-width="1"/>
+      <line x1="28" y1="18" x2="28" y2="382" stroke="#fff9ee" stroke-opacity=".20" stroke-width="1"/>
+      <text x="44" y="48" font-family="Georgia,serif" font-size="11" fill="#fff0da" letter-spacing="2.2">BOOK 02 · FIELD NOTES</text>
+      <rect x="78" y="96" width="154" height="148" rx="2" fill="none" stroke="#fff9ee" stroke-opacity=".44" stroke-width="1"/>
+      <rect x="92" y="110" width="126" height="120" rx="2" fill="#fff9ee" fill-opacity=".15" stroke="#fff9ee" stroke-opacity=".36" stroke-width="1"/>
+      <line x1="112" y1="138" x2="196" y2="138" stroke="#ffffff" stroke-opacity=".86" stroke-width="1.35"/>
+      <line x1="112" y1="158" x2="184" y2="158" stroke="#ffffff" stroke-opacity=".64" stroke-width="1.2"/>
+      <line x1="112" y1="178" x2="192" y2="178" stroke="#ffffff" stroke-opacity=".64" stroke-width="1.2"/>
+      <line x1="112" y1="198" x2="164" y2="198" stroke="#ffffff" stroke-opacity=".64" stroke-width="1.2"/>
+      <rect x="188" y="191" width="10" height="10" rx="1.5" fill="#fde098"/>
+      <text x="44" y="302" font-family="'Noto Serif SC',Songti SC,serif" font-size="28" font-weight="600" fill="#ffffff" letter-spacing="3">日常随记</text>
+      <line x1="44" y1="320" x2="86" y2="320" stroke="#fde098" stroke-width="1.8"/>
+      <text x="44" y="344" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="11.5" fill="#fff2e2">工业一线、商业观察与当下生活切片</text>
+      <text x="44" y="366" font-family="Georgia,serif" font-size="10.5" fill="#f7dec4">ZhaoZhaoLab · 12 篇独立随笔</text>
+    </svg>

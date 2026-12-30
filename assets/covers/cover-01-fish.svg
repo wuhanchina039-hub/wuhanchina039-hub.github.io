@@ -1,0 +1,32 @@
+<svg viewBox="0 0 300 400" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <linearGradient id="bgFish" x1="0.12" y1="0" x2="0.88" y2="1">
+          <stop offset="0%" stop-color="#439883"/>
+          <stop offset="52%" stop-color="#2e7c69"/>
+          <stop offset="100%" stop-color="#216152"/>
+        </linearGradient>
+        <radialGradient id="glowFish" cx="0.68" cy="0.30" r="0.64">
+          <stop offset="0%" stop-color="#bdf0dd" stop-opacity=".46"/>
+          <stop offset="52%" stop-color="#76c9b0" stop-opacity=".16"/>
+          <stop offset="100%" stop-color="#216152" stop-opacity="0"/>
+        </radialGradient>
+        <filter id="frost1"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="3" stitchTiles="stitch"/><feColorMatrix type="matrix" values="0 0 0 0 1 0 0 0 0 0.99 0 0 0 0 0.96 0 0 0 0.045 0"/></filter>
+      </defs>
+      <rect width="300" height="400" fill="url(#bgFish)"/>
+      <rect width="300" height="400" fill="url(#glowFish)"/>
+      <rect width="300" height="400" filter="url(#frost1)"/>
+      <rect x="0" y="0" width="14" height="400" fill="#144338" opacity=".24"/>
+      <rect x="18" y="18" width="264" height="364" fill="none" stroke="#faf6ea" stroke-opacity=".38" stroke-width="1"/>
+      <line x1="28" y1="18" x2="28" y2="382" stroke="#faf6ea" stroke-opacity=".20" stroke-width="1"/>
+      <text x="44" y="48" font-family="Georgia,serif" font-size="11" fill="#e5f5ee" letter-spacing="2.2">BOOK 01 · ON EPISTEMOLOGY</text>
+      <path d="M226 154 A74 74 0 1 1 182 104" fill="none" stroke="#fcf9f1" stroke-opacity=".34" stroke-width="1.15" stroke-linecap="round"/>
+      <path d="M206 160 A54 54 0 1 1 176 122" fill="none" stroke="#fcf9f1" stroke-opacity=".54" stroke-width="1.15" stroke-linecap="round"/>
+      <path d="M114 190 C128 195 135 202 140 206 C158 216 184 208 202 188 C210 179 214 167 215 157 C205 155 191 157 175 166 C155 177 142 195 134 207 C129 213 123 218 115 221" fill="none" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="195" cy="171" r="2.4" fill="#ffffff"/>
+      <circle cx="218" cy="136" r="3.4" fill="none" stroke="#ffffff" stroke-opacity=".92" stroke-width="1.35"/>
+      <circle cx="232" cy="116" r="5.4" fill="#f0754d"/>
+      <text x="44" y="302" font-family="'Noto Serif SC',Songti SC,serif" font-size="28" font-weight="600" fill="#ffffff" letter-spacing="3">不存在的鱼</text>
+      <line x1="44" y1="320" x2="86" y2="320" stroke="#f6d78f" stroke-width="1.8"/>
+      <text x="44" y="344" font-family="'PingFang SC','Microsoft YaHei',sans-serif" font-size="11.5" fill="#e8f6f0">从分类边界出发，看世界如何被构建</text>
+      <text x="44" y="366" font-family="Georgia,serif" font-size="10.5" fill="#cce6dc">ZhaoZhaoLab · 四幕全本</text>
+    </svg>

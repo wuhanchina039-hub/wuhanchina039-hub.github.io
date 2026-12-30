@@ -1,0 +1,5 @@
+# ZhaoZhaoLab Production Mode (https://zhaozhaolab.com/)
+User-agent: *
+Allow: /
+
+Sitemap: https://zhaozhaolab.com/sitemap.xml

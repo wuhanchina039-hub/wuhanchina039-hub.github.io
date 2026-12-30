@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>那一刀，挥向何处？｜AI逆向、合规边界与规则前的良知｜日常随记</title><meta name="description" content="当AI让软件逆向与复现门槛骤降，构建者的真正壁垒还剩什么？拆解形似与神合、逆向的技术下沉作用与获利分界，追问当能力走在规矩前面时，人该如何约束选择。">
+    <meta name="robots" content="index,follow"><link rel="canonical" href="https://zhaozhaolab.com/notes/where-does-the-blade-swing/">
+    <meta property="og:title" content="那一刀，挥向何处？｜AI逆向、合规边界与规则前的良知｜日常随记"><meta property="og:description" content="当AI让软件逆向与复现门槛骤降，构建者的真正壁垒还剩什么？拆解形似与神合、逆向的技术下沉作用与获利分界，追问当能力走在规矩前面时，人该如何约束选择。"><meta property="og:url" content="https://zhaozhaolab.com/notes/where-does-the-blade-swing/">
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="ZhaoZhaoLab"><meta property="og:locale" content="zh_CN">
+    <meta property="og:image" content="https://zhaozhaolab.com/assets/social/notes.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+    <meta property="og:image" content="https://zhaozhaolab.com/assets/social/notes-square.png"><meta property="og:image:width" content="400"><meta property="og:image:height" content="400">
+    <meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://zhaozhaolab.com/assets/social/notes.png">
+    <meta property="article:author" content="https://zhaozhaolab.com/about/#author">
+    <meta property="article:published_time" content="2026-12-30">
+    <meta property="article:modified_time" content="2026-12-30">
+    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","@id":"https://zhaozhaolab.com/notes/where-does-the-blade-swing/#article","headline":"那一刀，挥向何处？","description":"当AI让软件逆向与复现门槛骤降，构建者的真正壁垒还剩什么？拆解形似与神合、逆向的技术下沉作用与获利分界，追问当能力走在规矩前面时，人该如何约束选择。","inLanguage":"zh-CN","url":"https://zhaozhaolab.com/notes/where-does-the-blade-swing/","mainEntityOfPage":{"@type":"WebPage","@id":"https://zhaozhaolab.com/notes/where-does-the-blade-swing/"},"isPartOf":{"@type":"CreativeWork","@id":"https://zhaozhaolab.com/notes/#work","name":"日常随记"},"publisher":{"@type":"Organization","@id":"https://zhaozhaolab.com/#organization","name":"ZhaoZhaoLab","url":"https://zhaozhaolab.com/"},"keywords":["AI逆向","形似与神合","技术下沉","合规边界","青龙偃月刀","良知与自我约束"],"about":[{"@type":"Thing","name":"AI逆向与构建者认知壁垒"},{"@type":"Thing","name":"技术普及与规则滞后时的良知边界"}],"mentions":[{"@type":"Book","name":"不存在的鱼"},{"@type":"Chapter","name":"人人都有一把青龙偃月刀"}],"author":{"@id":"https://zhaozhaolab.com/about/#author"},"copyrightHolder":{"@id":"https://zhaozhaolab.com/about/#author"},"image":"https://zhaozhaolab.com/assets/social/notes.png","datePublished":"2026-12-30","dateModified":"2026-12-30"},{"@type":"BreadcrumbList","@id":"https://zhaozhaolab.com/notes/where-does-the-blade-swing/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"https://zhaozhaolab.com/"},{"@type":"ListItem","position":2,"name":"日常随记","item":"https://zhaozhaolab.com/notes/"},{"@type":"ListItem","position":3,"name":"那一刀，挥向何处？","item":"https://zhaozhaolab.com/notes/where-does-the-blade-swing/"}]}]}</script>
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/tokens.css"><link rel="stylesheet" href="/assets/site.css">
+<script type="module" src="/assets/site.mjs"></script>
+</head>
+<body class="layout-article">
+<a class="skip-link" href="#main">跳到正文</a>
+<div class="sheet zz-xuan-sheet" id="top">
+<header class="masthead">
+    <div class="read-progress" aria-hidden="true"></div>
+    <a class="brand" href="/"><img src="/assets/logo-l3-seal.svg" width="29" height="29" alt=""><span>ZhaoZhao<i>Lab</i></span></a>
+    <nav class="desktop-nav" aria-label="全站书架">
+      <a href="/">首页</a>
+      <a href="/fish/">不存在的鱼</a><a href="/notes/">日常随记</a><a href="/life-possibilities/">当活着不再需要耗尽一生</a>
+      <a href="/about/">关于我</a>
+    </nav>
+    <nav class="mobile-nav" aria-label="阅读工具">
+      <button class="tool " type="button" data-open="book-toc" aria-controls="book-toc" aria-haspopup="dialog"><svg class="icon" aria-hidden="true" viewBox="0 0 20 20"><use href="/assets/icons.svg#ic-toc"></use></svg>目录</button>
+      <button class="tool appearance-button" type="button" data-open="appearance" aria-controls="appearance" aria-haspopup="dialog">Aa</button>
+      <button class="tool menu-button" type="button" data-open="site-shelf" aria-controls="site-shelf" aria-haspopup="dialog" aria-label="全站书架">☰</button>
+    </nav>
+  </header>
+<main class="main-content" id="main">
+<nav class="breadcrumbs" aria-label="当前位置"><a href="/">首页</a> ／ <a href="/notes/">日常随记</a> ／ 那一刀，挥向何处？</nav>
+    <article class="reading-body" id="reading-body"><header class="article-head"><span class="chapter-kicker" data-chrome="">日常随记 · 独立随笔</span><h1>那一刀，挥向何处？</h1><div class="chapter-rule" aria-hidden="true"></div></header>
+<p>前些天，群里转来一张短视频截图。配文讲的是当下颇受关注的“AI 逆向”——说是不用源代码，只要把一款软件丢给 AI，它就能自动研究功能、重写出一套一模一样的版本。截图传到别的群里，很快引发了一阵不小的躁动，有人感叹程序员的护城河正在崩塌，有人替软件创业者捏一把汗，也有人跃跃欲试，觉得普通人靠着业务理解和 AI 编程，终于也能做出像样的产品。</p>
+<p>看完那张截图和群里的讨论，我反倒觉得，大家的激动很大程度上来自把三件原本不在同一层面的事情揉在了一起：构建者真正值钱的东西是什么，逆向者在技术演进里究竟扮演着什么角色，以及当一个人的能力越过既有约束之后，行为的边界又该落在哪里。这三件事若不拆开看，无论焦虑还是兴奋，都很容易滑向情绪。</p>
+<p>先说最直接的一个问题：AI 逆向究竟能够还原什么？我不否认逆向的存在，也不怀疑 AI 会大幅拉低逆向的门槛。但“形似”与“神合”，向来是两套不同的定位。一款软件也好，一套交付给市场的系统也罢，摆在明面上的视觉界面、交互形式、功能模块、操作流程，乃至一部分相对清晰的业务规则，本质上都是已经凝固下来的构建成果。借助今天的工具，把这些外在形态拆解开来、重新拼出一套高度相似的东西，难度确实比过去低了许多。</p>
+<p>可一旦往深一层看，事情就没有那么简单了。那些藏在业务规则背后的判断依据与成立条件，以及当外部环境变化时重新搭出解决方案的能力，很难只靠盯着现有成品就原样搬走。就拿我近些年一直在打磨的一套工业企业网站商业表达体系来说。假设今天有人把已经交付出去的几十个工业工程网页全部拿走，交给 AI 反复分析，再生成一套视觉和结构高度相似的网站，他有没有可能做到？当然有。但他拿到手的，只是我们最终留下的选择，却未必知道这些选择背后经过了怎样的权衡——为什么要把供应方的商业意图与买方的真实决策路径并行安放，为什么有些页面需要把工程能力讲透、另一些页面却必须懂得克制，又或者当服务对象从一家机电工程企业换成一家完全不同的制造企业时，哪些做法应该保留，哪些规则必须推翻重写。更何况，在每一套最终呈现的成品背后，还有大量曾经被认真推演过、最后又被亲手放弃的备选方案。那些没有出现在屏幕上的取舍，同样构成了构建者真正的认知积累。</p>
+<p>当然，如果把问题再往前推一步：假如某一款应用真的能够被低成本、完整地复现，并且在同样的市场环境里稳定提供同等质量的服务，那又该如何看待？坦白说，如果一个应用轻而易举就能被人做到形神合一，那它原有的技术稀缺性确实值得重新评估，市场竞争迟早也会替它重新定价，这样的应用本身也确实谈不上需要多么严密的保护。只是，即便如此，这里依然有三件事不能画上等号：一项创造的价值，取决于它解决了什么问题；它的竞争壁垒，取决于别人需要付出多大代价才能提供同等价值；而它是否应当获得保护的正当性，则涉及创造者的合法权益与社会认可的行为规则。一个看起来简单到任何人都能轻松上手的方案，有时是一个人花十年功夫才摸出来的；后来者十分钟就能看懂，并不能倒推出那十年的探索只值十分钟。正如我在《不存在的鱼》里反复触及的一个现象：后来者之所以能够轻而易举地看见，很多时候恰恰是因为前人已经完成了最艰难的那部分构建。</p>
+<p>不过，若只是站在构建者的立场上警惕逆向，视野也还是窄了。回头再看逆向者，他们并不是天然只具备破坏性。很多时候，逆向者反而是新工具、新系统最敏锐的漏洞测试者。拆解与复现的过程，往往能暴露出技术实现里尚未察觉的缺陷、原有系统里过度复杂的设计、被人为抬高的使用门槛，以及那些随着环境变化早已失去必要性的技术限制。把视角放得再宽一些，逆向甚至不只是挑错，也是推动技术进一步下沉、打破不必要壁垒的一股动力。如果人类社会里所有既有构建都不允许被重新审视、拆解和质疑，前人的成果就会变成后人的围墙，很多技术进步恐怕也很难发生。</p>
+<p>可承认逆向的客观社会价值之后，紧接着就必须面对一个绕不开的追问：既然这件事客观上能暴露漏洞、推动技术下沉，那么靠这份本事去挣钱，究竟有什么不妥？问题恰恰出在这里——一种行为客观上产生了积极的社会作用，并不自动赋予行为者以任何方式从中获利的正当性。道理其实很朴素：发现别人家的门锁存在设计缺陷，客观上确实能帮制造商改进门锁、提高整个行业的安全标准；可发现缺陷之后，究竟是把问题反馈给对方、靠合规的安全研究获得回报，还是顺手把门撬开、把屋里别人攒下的东西搬走变现，这显然是性质截然不同的两件事。技术下沉值得期待，但以怎样的方式推进下沉、是否守住合规经营的底线，同样必须摆在台面上审视。</p>
+<p>顺着这条线索再往前想，我忽然意识到，这张截图背后真正值得留意的，其实已经不只是软件逆向这一件事了。此前写《人人都有一把青龙偃月刀》时，我讨论的是：当 AI 让越来越多普通人握住同样强大的工具，人与人之间的认知与能力差距是否会就此拉平？今天再看，同样一把青龙偃月刀，其实还藏着另一个维度——当这把刀真的交到越来越多的人手里，人与人之间的分化，不只体现在谁更会使刀，还体现在各自决定把这把刀挥向哪里。有人拿它开山辟路，有人拿它修补前人未曾留意的漏洞，有人拿它护住自己和他人的劳动成果，也必然有人拿它去攫取别人已经完成的积累。</p>
+<p>更棘手的是，技术能力的普及速度与社会行为规范的建立速度之间，几乎总是存在时间差。过去，许多事我们没有做，往往只是因为做不到——专业知识、资金门槛、时间成本、组织资源，都在客观上替人划好了边界。如今 AI 正在迅速撤掉其中的许多门槛，青龙偃月刀已经握在手里了，可关于这把刀能挥向哪里、哪些行为越了界、造成后果该由谁承担责任，社会未必来得及立刻制定出完整清晰的规矩。甚至很多新问题，往往要等事情真正发生、有人承受了代价之后，人们才会意识到这里需要立规。</p>
+<p>当外在的门槛一道道撤去，当能力真正走在了规矩的前面，一个过去很少需要认真作答的问题，便实打实地摆到了每一个握刀的人面前：在明明已经做得到、而规矩又尚未抵达的地方，我们究竟依据什么作出选择？</p>
+<p>在《不存在的鱼》里，我曾反复承认人的认知有局限，既有的规则有漏洞，现实条件也在不断变化。但承认这些局限，从来不是为了替越界找借口，恰恰相反，正因为我们无法穷尽一个行为可能牵连出的全部后果，才更需要在能力所及的范围里，保有基本的良知与谨慎。合规经营是一道必须守住的底线，但在规则已经明确的地方遵守规则，只是最基本的要求；在规则尚未抵达的空白窗口期里，依然能够凭借内在的克制拉住自己，或许才更显珍贵。因为到了那个时刻，约束一个人行为的力量，已经不再来自外界的门槛，而只能来自他自己。</p>
+<p id="quote-1">技术的进步正在不断扩大一个人“能够做什么”的范围；而一个人愿意在多大的能力范围内主动约束自己的行为，或许也将越来越成为衡量一个人的重要尺度。</p>
+<p>“君子爱财，取之有道。”古人写下这八个字的时候，自然无从想象今天的计算机、软件逆向与人工智能。可跨越了这么长的岁月，当技术把一道道外在的限制逐步解除，这句朴素的话非但没有过时，反而显出了比过去更沉的分量。</p>
+</article>
+    <section class="article-actions" aria-label="转发与自愿赞赏">
+    <p>如果这篇文字让你多看见了一层，欢迎转发给同路人，或自愿赞赏支持作者继续写下去。</p>
+    <div class="actions"><button class="tool" type="button" data-share="article"><svg class="icon" aria-hidden="true" viewBox="0 0 20 20"><use href="/assets/icons.svg#ic-share"></use></svg>生成图文转发卡</button>
+      <button class="tool reward-button" type="button" data-reward aria-expanded="false" aria-controls="reward"><span><svg class="icon" aria-hidden="true" viewBox="0 0 20 20"><use href="/assets/icons.svg#ic-reward"></use></svg>赞赏支持作者</span></button>
+    </div>
+    <div class="reward" id="reward" hidden>
+      <img src="/assets/images/wechat-reward-qr.jpg" alt="zhao zhao 的微信赞赏码" width="1024" height="1024" loading="lazy">
+      <p class="reward-mobile">微信内长按上方二维码，即可进入微信赞赏页（金额随心，纯属自愿支持）</p>
+      <p class="reward-desktop">打开微信扫一扫上方二维码，自愿赞赏支持作者继续写下去</p>
+      <p>原创内容暂未对外授权 · 商务合作 <a href="mailto:hi@zhaozhaolab.com">hi@zhaozhaolab.com</a></p>
+    </div>
+  </section><section class="onward" aria-label="思想回响"><h2><svg class="icon" aria-hidden="true" viewBox="0 0 20 20"><use href="/assets/icons.svg#ic-echo"></use></svg>思想回响</h2><div class="paper-grid"><a class="paper-link" href="/life-possibilities/tool-and-cognition/">
+    <span>当活着不再需要耗尽一生</span>
+    <strong>人人都有一把青龙偃月刀</strong><p>前篇问工具平权后能力差距还在吗，本篇接问握住刀后挥向何处</p>
+  </a><a class="paper-link" href="/fish/scope-of-builders/">
+    <span>不存在的鱼</span>
+    <strong>构建者看见的范围</strong><p>进一步理解已完成的构建与构建者自身认知边界的关系</p>
+  </a></div></section>
+    <nav class="paper-grid onward" aria-label="继续阅读"><a class="paper-link" href="/notes/ability-and-boundaries/"><span>上一篇</span><strong>能者不是忍者</strong></a><a class="paper-link" href="/notes/to-our-future-selves/"><span>下一篇</span><strong>写给未来的我们</strong></a></nav>
+</main>
+<footer class="footer">
+    <p>本网站（zhaozhaolab.com）发布的全部原创内容版权归 ZhaoZhaoLab 作者所有，暂未授权给任何组织、团队或个人使用，商务合作可联系 <a href="mailto:hi@zhaozhaolab.com">hi@zhaozhaolab.com</a>。</p>
+    <div class="actions"><a href="/about/#copyright"><svg class="icon" aria-hidden="true" viewBox="0 0 20 20"><use href="/assets/icons.svg#ic-copy"></use></svg>版权声明</a><button class="tool" type="button" data-share="site"><svg class="icon" aria-hidden="true" viewBox="0 0 20 20"><use href="/assets/icons.svg#ic-share"></use></svg>分享本站</button></div>
+  </footer>
+</div>
+<nav class="reader-rail" aria-label="阅读书签">
+    <button class="tool " type="button" data-open="book-toc" aria-controls="book-toc" aria-haspopup="dialog"><svg class="icon" aria-hidden="true" viewBox="0 0 20 20"><use href="/assets/icons.svg#ic-toc"></use></svg><span>目录</span></button>
+    <button class="tool " type="button" data-open="appearance" aria-controls="appearance" aria-haspopup="dialog"><svg class="icon" aria-hidden="true" viewBox="0 0 20 20"><use href="/assets/icons.svg#ic-aa"></use></svg><span>Aa</span></button>
+    <a class="tool" href="#top" aria-label="回到顶部"><svg class="icon" aria-hidden="true" viewBox="0 0 20 20"><use href="/assets/icons.svg#ic-top"></use></svg><span>回顶</span></a>
+  </nav>
+<dialog id="book-toc" class="drawer" aria-labelledby="toc-heading">
+      <button class="tool dismiss" type="button" data-close aria-label="关闭">×</button><h2 id="toc-heading">日常随记 · 目录</h2>
+      <p><a href="/notes/#catalog">日常随记 · 全书目录</a></p><h3>独立随笔</h3><ol class="drawer-chapters"><li><a href="/notes/still-not-turning-back/">还不肯调头</a></li><li><a href="/notes/crutch-and-system/">拐杖与系统的边界</a></li><li><a href="/notes/after-dawn/">天亮以后</a></li><li><a href="/notes/ability-obsession-wasteland/">能力、执念与废土</a></li><li><a href="/notes/after-knowing-where-the-sun-is/">知道阳光在哪里以后</a></li><li><a href="/notes/industrial-catalog-sales-gap/">发了完整的产品目录，但客户没给下文</a></li><li><a href="/notes/road-through-difficulty/">路是在破窘里走顺的</a></li><li><a href="/notes/life-does-not-have-to-wait/">生活不必等到以后</a></li><li><a href="/notes/looking-back-beyond-the-circle/">跳出原来的圈层再回眸</a></li><li><a href="/notes/crossing-our-own-rivers/">同舟，但也都在自渡</a></li><li><a href="/notes/ability-and-boundaries/">能者不是忍者</a></li><li><a href="/notes/where-does-the-blade-swing/" aria-current="page">那一刀，挥向何处？</a></li><li><a href="/notes/to-our-future-selves/">写给未来的我们</a></li></ol>
+    </dialog>
+    <dialog id="site-shelf" class="drawer" aria-labelledby="shelf-heading">
+      <button class="tool dismiss" type="button" data-close aria-label="关闭">×</button><h2 id="shelf-heading">全站书架</h2>
+      <a class="drawer-home" href="/">首页</a>
+      <ul class="shelf-links"><li><a href="/fish/"><img class="small-cover" src="/assets/covers/cover-01-fish.svg" alt="《不存在的鱼》封面" width="300" height="400"><span>不存在的鱼<small>四幕全本 · 32 篇正文</small></span></a></li><li><a href="/notes/"><img class="small-cover" src="/assets/covers/cover-02-notes.svg" alt="《日常随记》封面" width="300" height="400"><span>日常随记<small>13 篇独立随笔</small></span></a></li><li><a href="/life-possibilities/"><img class="small-cover" src="/assets/covers/cover-03-life.svg" alt="《当活着不再需要耗尽一生》封面" width="300" height="400"><span>当活着不再需要耗尽一生<small>6 篇主体 + 后记</small></span></a></li><li><div><img class="small-cover" src="/assets/covers/cover-04-ai.svg" alt="《不要让AI成为你的拐杖》封面" width="300" height="400"><span>不要让AI成为你的拐杖<small>创作中 · 待更新</small></span></div></li></ul>
+      <div class="drawer-links"><a href="/about/">关于我</a><a href="/about/#copyright">版权声明</a></div>
+      <button class="tool" type="button" data-share="site"><svg class="icon" aria-hidden="true" viewBox="0 0 20 20"><use href="/assets/icons.svg#ic-share"></use></svg>分享本站</button>
+    </dialog>
+    <dialog id="appearance" class="compact-dialog" aria-labelledby="appearance-title">
+      <button class="tool dismiss" type="button" data-close aria-label="关闭">×</button><h2 id="appearance-title">阅读外观</h2>
+      <fieldset><legend>字号</legend><div class="settings-options">
+        <button class="tool" type="button" data-size="13" aria-pressed="false">13px</button><button class="tool" type="button" data-size="14" aria-pressed="false">14px</button><button class="tool" type="button" data-size="15" aria-pressed="false">15px</button><button class="tool" type="button" data-size="16" aria-pressed="false">16px</button><button class="tool" type="button" data-size="17" aria-pressed="false">17px</button>
+      </div></fieldset>
+      <fieldset><legend>字体</legend><div class="settings-options">
+        <button class="tool" type="button" data-font="sans" aria-pressed="true">清晰黑体</button>
+        <button class="tool" type="button" data-font="serif" aria-pressed="false">思源宋体</button>
+      </div></fieldset>
+    </dialog>
+    <dialog id="source-note" class="compact-dialog source-dialog" aria-labelledby="source-note-title">
+      <button class="tool dismiss" type="button" data-close aria-label="关闭">×</button><h2 id="source-note-title">原典出处</h2><div id="note-preview"></div>
+      <a class="tool" id="note-jump" href="#">到文末查看出处</a>
+    </dialog>
+    <dialog id="share-dialog" class="compact-dialog share-dialog" aria-labelledby="share-title">
+      <button class="tool dismiss" type="button" data-close aria-label="关闭">×</button><h2 id="share-title">图文转发卡</h2>
+      <p id="share-status" role="status"></p>
+      <img id="share-image" alt="含阅读二维码的图文转发卡" hidden>
+      <p id="share-hint" hidden>长按上方图片即可直接转发微信好友或保存分享</p>
+      <div class="settings-options">
+        <button class="tool" id="copy-link" type="button">复制页面链接</button>
+        <a class="tool" id="save-poster" download="ZhaoZhaoLab-分享卡.png" hidden>保存图文卡</a>
+      </div>
+      <input id="share-link" aria-label="页面链接" readonly hidden>
+    </dialog>
+<script type="application/json" id="share-data">{"page":{"url":"https://zhaozhaolab.com/notes/where-does-the-blade-swing/","level":"article","title":"那一刀，挥向何处？","lead":"过去许多界限人没有越过，有时未必全是因为多守原则，也可能是当时缺少做到的条件；当新工具撤掉外在门槛，约束只能回到人自己身上。","quote":"技术的进步正在不断扩大一个人“能够做什么”的范围；而一个人愿意在多大的能力范围内主动约束自己的行为，或许也将越来越成为衡量一个人的重要尺度。","section":"独立随笔","book":"notes"},"site":{"name":"ZhaoZhaoLab","url":"https://zhaozhaolab.com/","kicker":"ZhaoZhaoLab · 一条正在思考的鱼","headline":"人类创造工具，原本是为了突破自身的限制。","hook":"那么，当工具拥有越来越强大的能力以后，我们应该怎样重新构建人与工具、人与人、人与组织之间的关系，才能使这种能力的增长，持续转化为人的发展与自由？","footerCall":"不用下载 App，不用登录，扫码即读","logo":"/assets/logo-l3-seal.svg"},"books":[{"id":"fish","name":"不存在的鱼","cover":"/assets/covers/cover-01-fish.svg","accent":"#2e7c69","status":"四幕全本 · 32 篇正文","siteQuestion":"水里明明游着鱼，换一个问题去看，分类里的“鱼”却不再成立——我们以为天经地义的秩序，究竟是事物本身的样子，还是观察它的方式？","hook":"鱼一直生活在水里。发生变化的，是我们想弄清的问题，以及我们认识它们的方式。当一套曾带你走得很远的经验突然不再适用，留下来还能成为起点的，究竟是什么？","questions":["科学、企业与艺术各自构建了不同的秩序，为什么其中某一项做成了，并不代表另一项也能用同样的尺子衡量？","一项曾经托住过一代人的安排不再被沿用，是不是意味着它过去的付出也就失去了价值？","尺子可以刻得越来越精细，可知道一个人的某些特征，与拥有决定他生活的权利，究竟是不是同一件事？"],"quote":"一份已经完成的构建，因而也可能成为构建者回过头来认识自己的材料。","url":"https://zhaozhaolab.com/fish/"},{"id":"notes","name":"日常随记","cover":"/assets/covers/cover-02-notes.svg","accent":"#c9703c","status":"13 篇独立随笔","siteQuestion":"工作中的卡点、亲近里的疲惫、离开熟悉位置后的回望——寻常日子从不缺道理，缺的是在忙碌之间停下来，看见表象之下那些被忽略的关系。","hook":"有些事情发生时忙着应对，过去后又忙着赶路，直到某一天停下来才发现，真正让人卡住的往往不在事情本身，而在表象下面那些没有说破的关系。","questions":["资料明明按产线整理得齐全严谨，为什么销售不在场时，客户却迟迟跨不出做决定的第一步？","用上了越来越顺手的新工具，答案来得又快又漂亮，可真正落地交付时，人为什么反而更累？","亲近的人都在外面各自扛着疲惫，回到同一张桌前，为什么一不小心就用沉默或委屈撞伤了彼此？"],"quote":"理解事情，也理解身处其中的人；珍惜已经拥有的积累，也为尚未被认识的可能留下空间。","url":"https://zhaozhaolab.com/notes/"},{"id":"life-possibilities","name":"当活着不再需要耗尽一生","cover":"/assets/covers/cover-03-life.svg","accent":"#3285a0","status":"6 篇主体 + 后记","siteQuestion":"当越来越多的谋生劳作可以交给机器，多出来的时间与不断变强的能力，究竟是在替人增添任务，还是在替生命留出余地？","hook":"关于人工智能与机器人的讨论，常常迅速滑向被替代的担忧或不再劳动的空想。如果回到具体的生活处境，技术改变的究竟是人必须做什么，还是人还愿意做什么？","questions":["人人都握住了同样趁手的工具，获取答案越来越容易，为什么真正拉开距离的东西反而更难看见？","社会生产能力提高了，为什么省下来的时间还是很快被新的任务填满，没有自动变成个人的自由？","前人垫起的高度让我们能够更快抵达目的地，可拥有快的能力之后，人还有没有权利选择慢慢行走？"],"quote":"能力的拓展，应当为生命增加选项，而不必然为生命增加任务。","url":"https://zhaozhaolab.com/life-possibilities/"},{"id":"ai","name":"不要让AI成为你的拐杖","cover":"/assets/covers/cover-04-ai.svg","accent":"#5c7a6b","status":"创作中 · 待更新","siteQuestion":"当外在助力越来越强、答案越来越轻易可得，人怎样先把主体立住，让更强大的工具持续转化为自己的能力与自由？","hook":"工具给出的答案越来越流畅、越来越像那么回事，人一边享受省力，一边却容易把原本该自己走完的判断一并交出去。在讨论怎样把 AI 用得更好之前，先得问一句：人自己站在哪里？","questions":["同样一件工具，什么时候是在替你走路、让人慢慢失能的“拐杖”，什么时候才算你自己先动起来的“外骨骼”？","当知识下载不再构成壁垒，提问、识别、判断、构建与审计这几件事，怎样重新在人身上训练出来？","聊天窗口里一次次灵感乍现之后，隐性经验要经过怎样的清洗与约束，才能真正放进可控的生产系统？"],"quote":"我们借助这个时代最锋利的工具去拓展认识、推进实践，但始终记得，该用自己的腿走出来的路、该自己扛下来的判断，谁也替代不了。","url":null}]}</script>
+</body>
+</html>

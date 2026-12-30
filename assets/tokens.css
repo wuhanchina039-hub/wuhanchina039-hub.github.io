@@ -1,0 +1,99 @@
+/* ==========================================================================
+   ZhaoZhaoLab V4.0 Frozen Design Tokens (Production Build Spec)
+   Theme: 「一条正在思考的鱼 · 照见与回响」
+   Default Reading Standard: 清晰黑体 · Mobile 14px / PC Laptop 15px / PC Large 16px
+   ========================================================================== */
+
+:root {
+  /* 1. Core Palette */
+  --zz-wall: #ffffff;
+  --zz-xuan-base: #fcf9f2;
+  --zz-xuan-edge: #f9f6ee;
+  --zz-xuan-mob-center: #fdfaf4;
+  --zz-xuan-mob-edge: #faf7f0;
+
+  --zz-ink: #28271f;
+  --zz-ink-deep: #161712;
+  --zz-muted: #5e6961;
+  --zz-green: #184339;
+  --zz-rust: #a1472c;
+  --zz-hair: #e5dfd0;
+  --zz-tag-bg: rgba(232, 224, 206, 0.48);
+  --zz-tag-border: #dfd6c1;
+
+  /* 2. Four Books Vibrant Botanical & Mineral Accents */
+  --zz-book-fish: #2e7c69;
+  --zz-book-notes: #c9703c;
+  --zz-book-life: #3285a0;
+  --zz-book-ai: #5c7a6b;
+
+  /* 3. Typography Stacks (Sans-Serif Default, Serif via Aa toggle) */
+  --zz-font-sans: "PingFang SC", "Noto Sans SC", "Microsoft YaHei", "Hiragino Sans GB", sans-serif;
+  --zz-font-serif: "Noto Serif SC", "Source Han Serif SC", "Songti SC", "STSong", Georgia, serif;
+  --zz-font-body: var(--zz-font-sans);
+  --zz-font-ui: var(--zz-font-sans);
+
+  /* 4. Mobile-First Reading Scale (< 741px · 90% Primary) */
+  --zz-fs: 14px;
+  --zz-lh: 1.75;
+  --zz-pgap: 0.72em;
+  --zz-letter-spacing: 0.025em;
+  --zz-h1: 21px;
+  --zz-h2: 17px;
+  --zz-aux-min: 12px;
+  --zz-kicker-gap: 14px;
+
+  /* 5. Mobile Full-Bleed Xuan Paper Margins */
+  --zz-outer-top: 0px;
+  --zz-outer-x: 0px;
+  --zz-outer-bottom: 0px;
+  --zz-inner-x: 20px;
+  --zz-mob-header-h: 48px;
+}
+
+@media (max-width: 360px) {
+  :root {
+    --zz-inner-x: 18px;
+    --zz-h1: 20px;
+  }
+}
+
+/* PC Laptop (>= 741px): Pure White Wall + 10px Top Gap + V3.0 Framing */
+@media (min-width: 741px) {
+  :root {
+    --zz-fs: 15px;
+    --zz-lh: 1.80;
+    --zz-pgap: 0.75em;
+    --zz-letter-spacing: 0.02em;
+    --zz-h1: 27px;
+    --zz-h2: 19px;
+    --zz-aux-min: 13px;
+    --zz-kicker-gap: 22px;
+    --zz-outer-top: 10px;
+    --zz-outer-x: 100px;
+    --zz-outer-bottom: 90px;
+    --zz-inner-x: 100px;
+  }
+}
+
+/* PC Large Screen (>= 1440px) */
+@media (min-width: 1440px) {
+  :root {
+    --zz-fs: 16px;
+    --zz-h1: 30px;
+    --zz-h2: 20px;
+    --zz-outer-x: 150px;
+    --zz-outer-bottom: 110px;
+    --zz-inner-x: 150px;
+  }
+}
+
+/* Delicate Inline-SVG Xuan Paper Surface (Zero external image requests, zero vertical darkening) */
+.zz-xuan-sheet {
+  background-color: var(--zz-xuan-base);
+  background-image:
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='260' height='260' viewBox='0 0 260 260'%3E%3Cg fill='none' stroke='%23bfb094' stroke-linecap='round' opacity='0.13'%3E%3Cpath d='M14 28q18-4 34 2' stroke-width='0.6'/%3E%3Cpath d='M146 18q22 5 40-3' stroke-width='0.5'/%3E%3Cpath d='M78 72q14 6 26-2' stroke-width='0.55'/%3E%3Cpath d='M202 96q-16 8-32 1' stroke-width='0.5'/%3E%3Cpath d='M26 144q20-6 36 4' stroke-width='0.55'/%3E%3Cpath d='M124 166q24 3 44-5' stroke-width='0.6'/%3E%3C/g%3E%3C/svg%3E"),
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220' viewBox='0 0 220 220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.82' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix type='matrix' values='0 0 0 0 0.42 0 0 0 0 0.35 0 0 0 0 0.25 0 0 0 0.032 0'/%3E%3C/filter%3E%3Crect width='220' height='220' filter='url(%23n)'/%3E%3C/svg%3E"),
+    linear-gradient(90deg, var(--zz-xuan-mob-edge) 0%, var(--zz-xuan-mob-center) 14%, var(--zz-xuan-mob-center) 86%, var(--zz-xuan-mob-edge) 100%);
+  background-size: 260px 260px, 220px 220px, 100% 100%;
+}
