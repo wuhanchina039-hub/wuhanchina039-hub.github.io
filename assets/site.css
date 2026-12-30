@@ -297,6 +297,7 @@ body:has(dialog[open]) { overflow: hidden; }
     border: 1px solid #eee9df;
     box-shadow: 0 8px 28px #1b211609;
   }
+  .layout-home .sheet { margin-top: 0; border-top: 0; }
   .masthead { position: static; min-height: 64px; height: auto; gap: 20px; }
   .brand { font-size: 19px; }
   .brand img { width: 30px; height: 30px; }
