@@ -279,7 +279,8 @@ async function render(level, data) {
       : measure => articleBody(ctx, data, measure);
   const end = body(true);
   const height = Math.max(end + 212, level === 'article' ? 580 : 545);
-  const scale = devicePixelRatio >= 3 ? 3 : 2;
+  const inWeChat = /MicroMessenger/iu.test(navigator.userAgent);
+  const scale = inWeChat ? 2 : (devicePixelRatio >= 3 ? 3 : 2);
   canvas.width = W * scale;
   canvas.height = Math.ceil(height * scale);
   ctx = canvas.getContext('2d');
@@ -288,7 +289,7 @@ async function render(level, data) {
   banner(ctx, level, data, logo, level === 'site' ? null : book);
   body(false);
   footer(ctx, level === 'site' ? data.site.url : data.page.url, height - 186, data.site.footerCall);
-  return canvas.toDataURL('image/png');
+  return inWeChat ? canvas.toDataURL('image/jpeg', 0.92) : canvas.toDataURL('image/png');
 }
 
 export function poster(level, data) {

@@ -125,11 +125,12 @@
       <button class="tool dismiss" type="button" data-close aria-label="关闭">×</button><h2 id="source-note-title">原典出处</h2><div id="note-preview"></div>
       <a class="tool" id="note-jump" href="#">到文末查看出处</a>
     </dialog>
-    <dialog id="share-dialog" class="compact-dialog share-dialog" aria-labelledby="share-title">
+    <div class="share-backdrop" id="share-backdrop" hidden></div>
+    <dialog id="share-dialog" class="compact-dialog share-dialog" aria-labelledby="share-title" aria-modal="true">
       <button class="tool dismiss" type="button" data-close aria-label="关闭">×</button><h2 id="share-title">图文转发卡</h2>
       <p id="share-status" role="status"></p>
       <img id="share-image" alt="含阅读二维码的图文转发卡" hidden>
-      <p id="share-hint" hidden>长按上方图片即可直接转发微信好友或保存分享</p>
+      <p id="share-hint" class="share-hint" hidden>长按上方图片即可直接转发微信好友或保存分享</p>
       <div class="settings-options">
         <button class="tool" id="copy-link" type="button">复制页面链接</button>
         <a class="tool" id="save-poster" download="ZhaoZhaoLab-分享卡.png" hidden>保存图文卡</a>
