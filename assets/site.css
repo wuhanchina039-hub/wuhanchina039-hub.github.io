@@ -229,7 +229,7 @@ a.cover-card:hover .cover-title { color: var(--zz-rust); }
 .review-card[open] .when-closed, .review-card:not([open]) .when-open { display: none; }
 .book-dot { display: inline-block; width: 8px; height: 8px; border-radius: 50%; flex: none; background: var(--book-color); }
 .review-body { padding: 4px 18px 20px; border-top: 1px solid var(--zz-hair); }
-.review-body h1 { font-size: var(--zz-h2); margin-top: 14px; }
+.review-body h1, .review-body h3 { font-size: var(--zz-h2); margin-top: 14px; }
 .hub-heading { display: grid; grid-template-columns: clamp(88px,30%,160px) 1fr; align-items: center; gap: clamp(13px,3vw,35px); margin: 0 0 26px; padding-bottom: 24px; border-bottom: 1px solid var(--zz-hair); }
 .hub-cover { width: 100%; aspect-ratio: 3/4; }
 .hub-title h1 { margin: 0 0 .3em; }
