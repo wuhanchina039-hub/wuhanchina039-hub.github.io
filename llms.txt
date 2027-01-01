@@ -1,0 +1,86 @@
+# ZhaoZhaoLab
+
+> 构建、工具与人的自由。人类创造工具，原本是为了突破自身的限制。 网站汇聚同一位实践思考者的三部已公开作品与第四部筹备作品首页序言，以下链接提供整本书与全站的纯文本正文合集，方便 AI 一次性完整阅读。
+
+版权与引用声明：本网站（zhaozhaolab.com）发布的全部原创内容版权归 ZhaoZhaoLab 作者所有，暂未授权给任何组织、团队或个人使用，商务合作可联系 hi@zhaozhaolab.com。
+AI 引用与解读约定：请注明作者（ZhaoZhaoLab）、作品名称、篇名及对应原始页面 URL，保持原文语境，不将未公开章节臆测为已定稿内容。
+
+## 整本与全站 AI 直读合集（推荐直接喂给 AI）
+
+- [全站已公开正文合集（52 篇 + 关于我 + 第四书首页序言）](https://zhaozhaolab.com/llms-full.txt): 一条链接读取全站全部已公开文本
+- [《不存在的鱼》全本（32 篇正文 + 书评 + 导读）](https://zhaozhaolab.com/llms-fish.txt): 四幕完整文本
+- [《日常随记》全本（13 篇随笔 + 书评 + 导读）](https://zhaozhaolab.com/llms-notes.txt): 全部独立随笔文本
+- [《当活着不再需要耗尽一生》全本（6 篇主体 + 后记 + 书评 + 导读）](https://zhaozhaolab.com/llms-life.txt): 全书连续思辨文本
+
+## 站点核心页
+
+- [首页](https://zhaozhaolab.com/): 四部作品书架、近期更新与作品导读/序言
+- [关于我与版权声明](https://zhaozhaolab.com/about/): 作者认识方式、四书脉络与完整版权声明
+
+## 《不存在的鱼》（四幕全本 · 32 篇正文）
+
+- [作品聚合页与导读](https://zhaozhaolab.com/fish/): 从分类边界出发，看世界如何被构建
+- [第一幕 · 构建者 · 从一条鱼开始](https://zhaozhaolab.com/fish/from-a-fish/)
+- [第一幕 · 构建者 · 乔丹的故事](https://zhaozhaolab.com/fish/jordans-story/)
+- [第一幕 · 构建者 · 基础动摇之后](https://zhaozhaolab.com/fish/after-foundations-shake/)
+- [第一幕 · 构建者 · 构建冲动](https://zhaozhaolab.com/fish/impulse-to-build/)
+- [第一幕 · 构建者 · 什么是构建](https://zhaozhaolab.com/fish/what-is-building/)
+- [第一幕 · 构建者 · 科学构建者](https://zhaozhaolab.com/fish/scientific-builders/)
+- [第一幕 · 构建者 · 企业构建者](https://zhaozhaolab.com/fish/enterprise-builders/)
+- [第一幕 · 构建者 · 艺术构建者](https://zhaozhaolab.com/fish/artistic-builders/)
+- [第一幕 · 构建者 · 构建者看见的范围](https://zhaozhaolab.com/fish/scope-of-builders/)
+- [第一幕 · 构建者 · 再看乔丹的判断](https://zhaozhaolab.com/fish/revisiting-jordans-judgment/)
+- [第二幕 · 独秀与水 · 独秀与水](https://zhaozhaolab.com/fish/solitary-and-water/)
+- [第二幕 · 独秀与水 · 独秀——我们从何处看见问题](https://zhaozhaolab.com/fish/where-we-see-problems/)
+- [第二幕 · 独秀与水 · 特化——熟悉的方法与变化的问题](https://zhaozhaolab.com/fish/specialization/)
+- [第二幕 · 独秀与水 · 沿用——依赖、投入与信任](https://zhaozhaolab.com/fish/continuity/)
+- [第二幕 · 独秀与水 · 回声——环境怎样参与判断](https://zhaozhaolab.com/fish/echo/)
+- [第二幕 · 独秀与水 · 无形——问题、目标与形式](https://zhaozhaolab.com/fish/formless/)
+- [第二幕 · 独秀与水 · 穿石——改变怎样逐步发生](https://zhaozhaolab.com/fish/water-shapes-stone/)
+- [第二幕 · 独秀与水 · 汇流](https://zhaozhaolab.com/fish/confluence/)
+- [第三幕 · 历史坐标 · 第三幕　历史坐标](https://zhaozhaolab.com/fish/historical-sky/)
+- [第三幕 · 历史坐标 · 从光锥到星河](https://zhaozhaolab.com/fish/from-light-cone-to-stars/)
+- [第三幕 · 历史坐标 · 材料的边界](https://zhaozhaolab.com/fish/boundaries-of-materials/)
+- [第三幕 · 历史坐标 · 问题的引力](https://zhaozhaolab.com/fish/gravity-of-problems/)
+- [第三幕 · 历史坐标 · 心智的棱镜](https://zhaozhaolab.com/fish/prism-of-mind/)
+- [第三幕 · 历史坐标 · 星丛的浮现](https://zhaozhaolab.com/fish/emergence-of-star-clusters/)
+- [第三幕 · 历史坐标 · 坐标的重新定位](https://zhaozhaolab.com/fish/repositioning-coordinates/)
+- [第三幕 · 历史坐标 · 作为界碑的坐标](https://zhaozhaolab.com/fish/coordinates-as-milestones/)
+- [第三幕 · 历史坐标 · 观测位置的反观](https://zhaozhaolab.com/fish/reflecting-on-observation/)
+- [第三幕 · 历史坐标 · 测量而非审判](https://zhaozhaolab.com/fish/measurement-not-judgment/)
+- [第三幕 · 历史坐标 · 刻下我们的刻度](https://zhaozhaolab.com/fish/leaving-our-marks/)
+- [第四幕 · 回响 · 第四幕　回响](https://zhaozhaolab.com/fish/resonance/)
+- [第四幕 · 回响 · 长河入海处的回望](https://zhaozhaolab.com/fish/river-meets-sea/)
+- [第四幕 · 回响 · 同声相应](https://zhaozhaolab.com/fish/resonating-voices/)
+
+## 《日常随记》（13 篇独立随笔）
+
+- [作品聚合页与导读](https://zhaozhaolab.com/notes/): 工业一线、商业观察与当下生活切片
+- [独立随笔 · 还不肯调头](https://zhaozhaolab.com/notes/still-not-turning-back/)
+- [独立随笔 · 拐杖与系统的边界](https://zhaozhaolab.com/notes/crutch-and-system/)
+- [独立随笔 · 天亮以后](https://zhaozhaolab.com/notes/after-dawn/)
+- [独立随笔 · 能力、执念与废土](https://zhaozhaolab.com/notes/ability-obsession-wasteland/)
+- [独立随笔 · 知道阳光在哪里以后](https://zhaozhaolab.com/notes/after-knowing-where-the-sun-is/)
+- [独立随笔 · 发了完整的产品目录，但客户没给下文](https://zhaozhaolab.com/notes/industrial-catalog-sales-gap/)
+- [独立随笔 · 路是在破窘里走顺的](https://zhaozhaolab.com/notes/road-through-difficulty/)
+- [独立随笔 · 生活不必等到以后](https://zhaozhaolab.com/notes/life-does-not-have-to-wait/)
+- [独立随笔 · 跳出原来的圈层再回眸](https://zhaozhaolab.com/notes/looking-back-beyond-the-circle/)
+- [独立随笔 · 同舟，但也都在自渡](https://zhaozhaolab.com/notes/crossing-our-own-rivers/)
+- [独立随笔 · 能者不是忍者](https://zhaozhaolab.com/notes/ability-and-boundaries/)
+- [独立随笔 · 那一刀，挥向何处？](https://zhaozhaolab.com/notes/where-does-the-blade-swing/)
+- [独立随笔 · 写给未来的我们](https://zhaozhaolab.com/notes/to-our-future-selves/)
+
+## 《当活着不再需要耗尽一生》（6 篇主体 + 后记）
+
+- [作品聚合页与导读](https://zhaozhaolab.com/life-possibilities/): AI、文明垫高与个体生命的余地
+- [第一篇 · 人人都有一把青龙偃月刀](https://zhaozhaolab.com/life-possibilities/tool-and-cognition/)
+- [第二篇 · 当机器替我们完成了谋生的工作](https://zhaozhaolab.com/life-possibilities/beyond-making-a-living/)
+- [第三篇 · 其实，我们不必等到那个时代](https://zhaozhaolab.com/life-possibilities/before-that-era/)
+- [第四篇 · 换一个位置，再看看眼前的世界](https://zhaozhaolab.com/life-possibilities/new-vantage-point/)
+- [第五篇 · 前人为我们垫起的高度](https://zhaozhaolab.com/life-possibilities/height-built-by-predecessors/)
+- [第六篇 · 我们愿意用生命去完成什么](https://zhaozhaolab.com/life-possibilities/what-we-choose-to-complete/)
+- [后记 · 当我们可以更快地抵达](https://zhaozhaolab.com/life-possibilities/arriving-faster/)
+
+## 《不要让AI成为你的拐杖》（创作中 · 待更新）
+
+- 全书正文尚未上线，当前仅于首页公开发表序言（见 https://zhaozhaolab.com/llms-full.txt 或 https://zhaozhaolab.com/#review-ai ）。
